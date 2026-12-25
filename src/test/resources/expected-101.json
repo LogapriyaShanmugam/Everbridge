@@ -1,0 +1,19 @@
+{
+  "alertId": 101,
+  "summaryBefore": [
+    { "channel": "EMAIL", "total": 5, "pending": 4, "sent": 0, "failed": 1 },
+    { "channel": "SMS",   "total": 5, "pending": 4, "sent": 1, "failed": 0 }
+  ],
+  "firstDispatch":           { "alertId": 101, "outcome": "PROCESSED", "attempted": 8, "sent": 6, "failed": 2 },
+  "overlappingDispatch":     { "alertId": 101, "outcome": "BUSY",      "attempted": 0, "sent": 0, "failed": 0 },
+  "dispatchAfterCompletion": { "alertId": 101, "outcome": "NO_WORK",   "attempted": 0, "sent": 0, "failed": 0 },
+  "summaryAfter": [
+    { "channel": "EMAIL", "total": 5, "pending": 0, "sent": 4, "failed": 1 },
+    { "channel": "SMS",   "total": 5, "pending": 0, "sent": 3, "failed": 2 }
+  ],
+  "failuresAfter": [
+    { "deliveryId": 1002, "displayName": "Asha Raman",   "channel": "EMAIL", "errorCode": "IO_ERROR" },
+    { "deliveryId": 1005, "displayName": "Chitra Iyer",  "channel": "SMS",   "errorCode": "REJECTED" },
+    { "deliveryId": 1007, "displayName": "Dev Malhotra", "channel": "SMS",   "errorCode": "IO_ERROR" }
+  ]
+}
